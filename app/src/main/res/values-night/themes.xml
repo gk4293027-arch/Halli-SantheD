@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.HalliSanthe" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/saffron</item>
+        <item name="colorPrimaryDark">@color/saffron_dark</item>
+        <item name="colorAccent">@color/earthy_green</item>
+        <item name="colorSecondary">@color/earthy_green</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="android:statusBarColor">@color/saffron_dark</item>
+        <item name="android:navigationBarColor">@color/white</item>
+        <item name="android:windowBackground">@color/background_cream</item>
+    </style>
+</resources>

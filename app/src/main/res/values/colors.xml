@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Indian Market Colors -->
+    <color name="saffron">#FF8C00</color>
+    <color name="saffron_dark">#E07800</color>
+    <color name="saffron_light">#FFB74D</color>
+    <color name="turmeric_yellow">#FFC107</color>
+    <color name="turmeric_light">#FFE082</color>
+    <color name="earthy_green">#2E7D32</color>
+    <color name="earthy_green_light">#66BB6A</color>
+    <color name="terracotta">#D84315</color>
+    <color name="deep_maroon">#880E4F</color>
+
+    <!-- Background Colors -->
+    <color name="background_cream">#FFF8F0</color>
+    <color name="background_warm">#FFF3E0</color>
+    <color name="white">#FFFFFF</color>
+    <color name="image_placeholder_bg">#FFF0E0</color>
+
+    <!-- Text Colors -->
+    <color name="text_dark">#1B1B1B</color>
+    <color name="text_medium">#555555</color>
+    <color name="text_light">#999999</color>
+
+    <!-- Chip Colors -->
+    <color name="chip_selected_bg">#FFFFFF</color>
+    <color name="chip_unselected_bg">#33FFFFFF</color>
+    <color name="chip_selected_text">#FF8C00</color>
+    <color name="chip_unselected_text">#FFFFFF</color>
+
+    <!-- Other -->
+    <color name="divider">#EEEEEE</color>
+    <color name="splash_start">#FF8C00</color>
+    <color name="splash_end">#E65100</color>
+</resources>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Halli-Santhe Digital</string>
+    <string name="tagline">Your Village Market, Now Digital</string>
+    <string name="vocal_for_local">Vocal for Local</string>
+    <string name="empty_state_title">The Market is Empty!</string>
+    <string name="empty_state_subtitle">Be the first artisan to add your products.\nTap the + button to get started.</string>
+    <string name="search_hint">Search for products...</string>
+    <string name="add_product">Add Product</string>
+    <string name="check_stock">Check Stock Availability</string>
+    <string name="no_products_found">No products found</string>
+    <string name="product_added">Product added successfully!</string>
+    <string name="all_categories">All</string>
+</resources>

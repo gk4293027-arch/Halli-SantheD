@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    <!-- Outer circle -->
+    <path
+        android:fillColor="#FFFFFF33"
+        android:pathData="M60,10 A50,50 0 1,1 60,110 A50,50 0 1,1 60,10z" />
+    <!-- Inner circle -->
+    <path
+        android:fillColor="#FFFFFF66"
+        android:pathData="M60,25 A35,35 0 1,1 60,95 A35,35 0 1,1 60,25z" />
+    <!-- Market icon -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M85,55l0.5,2.5H34.5L35,55H85M87,45H33v2h54V45M87,49H33l-1,8v2h1v12h34v-12h10v12h4V59h1v-2l-1,-8zM38,69v-8h24v8H38z" />
+</vector>
